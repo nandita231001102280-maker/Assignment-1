@@ -4,8 +4,8 @@ import Section from "./Section.jsx";
 export default function Contact() {
   return (
     <Section id="contact" heading="Contact">
-      <p>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
-      <p>GitHub: <a href="https://github.com/your-username">github.com/your-username</a></p>
+      <p>Email: <a href="mailto:yourname@example.com">nandita231001102280@technoindiaeducation.com</a></p>
+      <p>GitHub: <a href="https://github.com/your-username">github.com/nandita231001102280-maker</a></p>
     </Section>
   );
 }
