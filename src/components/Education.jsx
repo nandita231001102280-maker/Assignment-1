@@ -2,8 +2,8 @@ import Section from "./Section.jsx";
 
 // Replace the placeholders with your details
 const education = [
-  { course: "BCA (Hons)", place: "Your college name", year: "Start year - present" },
-  { course: "Higher Secondary (Class XII)", place: "Your school name", year: "Passing year" },
+  { course: "BCA (Hons)", place: "Techno India University", year: "2023 - 2027" },
+  { course: "Higher Secondary (Class XII)", place: "Barrackpore Girls' High School", year: "2021" },
 ];
 
 export default function Education() {
