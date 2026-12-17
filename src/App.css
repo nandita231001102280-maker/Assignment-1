@@ -1,0 +1,20 @@
+:root { --ink: #172a3a; --paper: #f7f9fb; --blue: #1f5fae; --mint: #d7efe6; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Trebuchet MS", "Segoe UI", sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; }
+a { color: var(--blue); overflow-wrap: anywhere; }
+.navbar { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.5rem; padding: 1rem 8%; background: var(--ink); }
+.navbar a { color: #fff; text-decoration: none; }
+.navbar a:hover, .navbar a:focus-visible { text-decoration: underline; }
+.header { padding: 5rem 8%; background: var(--mint); }
+.header h1 { font-size: clamp(2.8rem, 10vw, 6rem); line-height: 1.1; }
+.header p { font-size: 1.3rem; }
+.section { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; padding: 3rem 8%; border-bottom: 1px solid #d5dde5; scroll-margin-top: 4rem; }
+.section article { margin-bottom: 1rem; }
+.skills { display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; }
+.skills li { border: 2px solid var(--blue); border-radius: 4px; padding: 0.3rem 0.9rem; }
+.footer { padding: 1.5rem 8%; text-align: center; background: var(--ink); color: #fff; }
+@media (max-width: 600px) {
+  .navbar { justify-content: center; gap: 1rem; }
+  .section { grid-template-columns: 1fr; gap: 0.75rem; }
+}
